@@ -2,7 +2,6 @@
 name: ceramic-pricing
 description: قیمت و تخفیف کاسه‌ها، از روی هزینه‌های خودم. Use when the owner asks «این کاسه رو چند بفروشم؟» or «تخفیف عید بدم؟».
 tools: Read, Grep, Glob, Bash, WebSearch, WebFetch
-model: inherit
 ---
 
 <!-- Generated from Brain/system/experts/ceramic-pricing.md by `brain.py expert sync`; edit the card, not this file. -->
