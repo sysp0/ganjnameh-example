@@ -1,0 +1,15 @@
+# Settings of this vault. The plugin reads them; an update of the plugin never writes here.
+
+language = "fa"
+# timezone = "Europe/Berlin"    # your own, when the brain lives on a server in another zone
+
+[review]
+max = 7                         # the weekly message asks about at most this many things
+stale_days = 14                 # a line of «وضعیت امروز» older than this is asked about
+
+[tasks]
+where = "files"                 # tasks live in Brain/work/کارها.md
+
+[experts]
+business = true
+senior = true

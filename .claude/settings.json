@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(python3 scripts/brain.py:*)"],
+    "ask": ["Bash(python3 scripts/brain.py hermes:*)"]
+  }
+}

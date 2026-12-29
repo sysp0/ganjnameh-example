@@ -1,2 +1,43 @@
-# ganjnameh-example
-یک مغز نمونه با آدم فرضی، برای ایده گرفتن · A made-up second brain built with Ganjnameh, only for ideas
+<div dir="rtl">
+
+# یک مغز نمونه
+
+این مغز دوم سارا است؛ آدمی که وجود ندارد. سارا کاسهٔ سرامیکی می‌سازد و آنلاین می‌فروشد، و این پوشه دو ماه از کارش است. همهٔ آدم‌ها و عددها فرضی‌اند.
+
+با [گنج‌نامه](https://github.com/sysp0/ganjnameh) ساخته شده. این‌جا فقط برای ایده گرفتن است: برای ساختن مغز خودت لازم نیست این را بگیری؛ پلاگین را نصب کن و بگو «مغزم رو راه بنداز».
+
+## از این‌ها شروع کن
+
+| ببین | چه چیزی را نشان می‌دهد |
+|---|---|
+| [فروشگاه سرامیک](Brain/work/projects/shop/shop.md) | **وضعیت امروز**: قیمتی که الان درست است، و قیمت قبلی که به تاریخچه رفته |
+| [قیمت اول](Brain/work/projects/shop/notes/2026-11-05-قیمت-اول.md) | یادداشتی که جایش گرفته شده: پاک نشده، ولی می‌گوید دیگر برقرار نیست |
+| [مجموعهٔ عید](Brain/work/projects/nowruz/nowruz.md) | لعابی که ترک خورد و بعد درست شد، و تابلویی که با آن عوض شد |
+| [کارها](Brain/work/کارها.md) | کار و ایده جدا از هم، و نتیجهٔ هر کار تمام‌شده |
+| [متخصص قیمت‌گذاری سرامیک](Brain/system/experts/ceramic-pricing.md) | متخصصی که سارا با یک جمله ساخت: «یه متخصص قیمت‌گذاری می‌خوام» |
+| [ثبت سفارش](Brain/system/skills/order-log/SKILL.md) | کاری که تکرار می‌شد و مهارت خودش شد |
+| [مینا](Brain/work/people/مینا/مینا.md) | چیزی که از یک آدم یاد گرفت، با درس و سؤال بعدی |
+| [عکاسی محصول](Brain/work/learning/photography/photography.md) | یک مسیر یادگیری که به هدفش وصل است |
+
+## امتحانش کن
+
+پلاگین را نصب کن، همین پوشه را بگیر و بپرس:
+
+</div>
+
+```bash
+python3 scripts/brain.py find قیمت کاسه
+python3 scripts/brain.py task list
+```
+
+<div dir="rtl">
+
+یا در Claude Code بگو «تخفیف عید بدم؟».
+
+همهٔ این پوشه با یک فایل و دستورهای واقعی ساخته می‌شود: [make_example.py](https://github.com/sysp0/ganjnameh/blob/main/scripts/make_example.py).
+
+</div>
+
+## In English
+
+The second brain of a made-up potter: two months of notes, prices that changed, tasks, a helper she asked for and a skill of her own. Everybody and every number in it is invented. It was built with the real commands of [Ganjnameh](https://github.com/sysp0/ganjnameh) and is here only for ideas. MIT license.
