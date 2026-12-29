@@ -23,14 +23,14 @@
 
 پلاگین را نصب کن، همین پوشه را بگیر و بپرس:
 
-</div>
+<div dir="ltr">
 
 ```bash
 python3 scripts/brain.py find قیمت کاسه
 python3 scripts/brain.py task list
 ```
 
-<div dir="rtl">
+</div>
 
 یا در Claude Code بگو «تخفیف عید بدم؟».
 
