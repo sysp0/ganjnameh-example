@@ -8,7 +8,7 @@ max = 7                         # the weekly message asks about at most this man
 stale_days = 14                 # a line of «وضعیت امروز» older than this is asked about
 
 [tasks]
-where = "files"                 # tasks live in Brain/work/کارها.md
+where = "files"                 # tasks live in Brain/work/tasks.md
 
 [experts]
 business = true
