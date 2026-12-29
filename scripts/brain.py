@@ -14,6 +14,12 @@ PLUGIN = "ganjnameh"
 VAULT = Path(__file__).resolve().parent.parent
 
 
+def newest_first(folders):
+    """By version number. The time of a folder misleads: Claude Code marks the old version after it has installed the new one."""
+    return sorted(folders, key=lambda path: ([int(part) for part in path.name.split(".")] if re.fullmatch(r"\d+(\.\d+)+", path.name) else [],
+                                             path.stat().st_mtime), reverse=True)
+
+
 def engines():
     if os.environ.get("BRAIN_ENGINE"):
         yield Path(os.environ["BRAIN_ENGINE"]).expanduser()
@@ -23,7 +29,7 @@ def engines():
         yield VAULT / Path(named.group(1)).expanduser()
     for place in (f".claude/plugins/cache/*/{PLUGIN}/*", f".codex/plugins/cache/*/{PLUGIN}/*",
                   f".hermes/plugins/{PLUGIN}", PLUGIN):
-        yield from sorted(Path.home().glob(place), key=lambda path: path.stat().st_mtime, reverse=True)
+        yield from newest_first(Path.home().glob(place))
 
 
 for engine in engines():
