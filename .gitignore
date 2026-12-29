@@ -1,0 +1,14 @@
+# Secrets and machine settings
+.env
+.env.*
+*.key
+*.pem
+
+# Notes that must never leave this machine
+local-only/
+
+# Editor state
+.obsidian/
+.trash/
+.DS_Store
+__pycache__/
