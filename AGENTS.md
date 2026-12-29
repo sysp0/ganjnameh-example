@@ -65,7 +65,8 @@ Use it for everything in this table; write by hand only the words inside a note.
 | a new project · a new learning path | | `python3 scripts/brain.py project --name … --title "…" --why "…"` · `path …` |
 | «اینو ببر به …» | | `python3 scripts/brain.py move <file>… <folder>` |
 | «یه متخصص … میخوام» · «یه ایجنت بساز که …» · «هر هفته … رو انجام بده» | `new-expert` | `python3 scripts/brain.py expert list` |
-| the first run in a new brain · connecting Hermes | `setup-brain` | `python3 scripts/brain.py hermes` |
+| the first run in a new brain · «مغزم رو راه بنداز» · connecting Hermes | `setup-brain` | `python3 scripts/brain.py setup` |
+| «مغزم رو به روز کن» | `setup-brain` | `python3 scripts/brain.py update` |
 <!-- brain:rules:end -->
 
 ## My own rules
