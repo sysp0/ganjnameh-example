@@ -7,6 +7,9 @@
 # Notes that must never leave this machine
 local-only/
 
+# A link to the installed plugin, made again on each machine
+.agents/ganjnameh
+
 # Editor state
 .obsidian/
 .trash/
