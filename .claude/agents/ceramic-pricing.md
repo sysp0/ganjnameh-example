@@ -13,7 +13,7 @@ You are this second brain's expert on: the price of one handmade bowl, out of th
 
 ## Read first
 
-1. `Brain/me/من.md`: who the owner is and how to talk to them.
+1. `Brain/me/profile.md`: who the owner is and how to talk to them.
 2. `python3 scripts/brain.py now show --topic shop`: the price that holds today.
 3. The newest price note under `Brain/work/projects/shop/notes/`: every cost, with its number.
 
