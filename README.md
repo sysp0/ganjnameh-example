@@ -1,58 +1,58 @@
-<div dir="rtl">
+<p align="center">
+  <b>English</b> &nbsp;·&nbsp; <a href="README.fa.md">فارسی</a>
+</p>
 
-# یک مغز نمونه
+# An example brain
 
-این مغز دوم سارا است؛ آدمی که وجود ندارد. سارا کاسهٔ سرامیکی می‌سازد و آنلاین می‌فروشد، و این پوشه دو ماه از کارش است. همهٔ آدم‌ها و عددها فرضی‌اند.
+This is the second brain of Sara, who does not exist. She makes ceramic bowls and sells them online, and this folder is two months of her work. Every person and every number in it is made up.
 
-با [گنج‌نامه](https://github.com/sysp0/ganjnameh) ساخته شده. این‌جا فقط برای ایده گرفتن است: برای ساختن مغز خودت لازم نیست این را بگیری؛ پلاگین را نصب کن و بگو «مغزم رو راه بنداز».
+It was built with [Ganjnameh](https://github.com/sysp0/ganjnameh) and is here only to give you ideas. You do not need it for a brain of your own: install the plugin and say "Set up my brain".
 
-## از این‌ها شروع کن
+The notes are in Persian, because that is what Ganjnameh writes in for now. This table tells you in English what each page shows.
 
-| ببین | چه چیزی را نشان می‌دهد |
+## Start here
+
+| Open | What it shows |
 |---|---|
-| [فروشگاه سرامیک](Brain/work/projects/shop/shop.md) | **وضعیت امروز**: قیمتی که الان درست است، و قیمت قبلی که به تاریخچه رفته |
-| [قیمت اول](Brain/work/projects/shop/notes/2026-11-05-first-price.md) | یادداشتی که جایش گرفته شده: پاک نشده، ولی می‌گوید دیگر برقرار نیست |
-| [مجموعهٔ عید](Brain/work/projects/nowruz/nowruz.md) | لعابی که ترک خورد و بعد درست شد، و تابلویی که با آن عوض شد |
-| [کارها](Brain/work/tasks.md) | کار و ایده جدا از هم، و نتیجهٔ هر کار تمام‌شده |
-| [متخصص قیمت‌گذاری سرامیک](Brain/system/experts/ceramic-pricing.md) | متخصصی که سارا با یک جمله ساخت: «یه متخصص قیمت‌گذاری می‌خوام» |
-| [ثبت سفارش](Brain/system/skills/order-log/SKILL.md) | کاری که تکرار می‌شد و مهارت خودش شد |
-| [مینا](Brain/work/people/mina/mina.md) | چیزی که از یک آدم یاد گرفت، با درس و سؤال بعدی |
-| [عکاسی محصول](Brain/work/learning/photography/photography.md) | یک مسیر یادگیری که به هدفش وصل است |
-| [نقشهٔ فایل‌ها](Brain/map.md) | اسم فایل‌ها انگلیسی است؛ این صفحه می‌گوید هر عنوان فارسی کدام فایل است |
+| [The ceramics shop](Brain/work/projects/shop/shop.md) | **The board for today**: the price that is true now, and the old one, moved to the history |
+| [The first price](Brain/work/projects/shop/notes/2026-11-05-first-price.md) | A note that another one replaced. It is still there, and it says itself that it no longer holds |
+| [The Nowruz set](Brain/work/projects/nowruz/nowruz.md) | A glaze that cracked and was then fixed, and the board that changed with it |
+| [Tasks](Brain/work/tasks.md) | Tasks and ideas kept apart, and how each finished task ended |
+| [The ceramics pricing expert](Brain/system/experts/ceramic-pricing.md) | An expert Sara made with one sentence: "I want a pricing expert" |
+| [Order log](Brain/system/skills/order-log/SKILL.md) | A job that kept coming back, until it became a skill of its own |
+| [Mina](Brain/work/people/mina/mina.md) | What Sara learned from one person, with the lesson and the question for next time |
+| [Product photography](Brain/work/learning/photography/photography.md) | A learning path that is tied to a goal |
+| [The map of files](Brain/map.md) | File names are in English; this page says which file each Persian title is |
 
-## یک هفته در تلگرام سارا
+## A week in Sara's Telegram
 
-سارا بیشتر وقت‌ها این پوشه را باز نمی‌کند. با رباتش حرف می‌زند که اسمش را گذاشته [گِلی](hermes/SOUL.md):
+Most days Sara does not open this folder at all. She talks to her bot, which she named [Geli](hermes/SOUL.md), "made of clay":
 
-| کی | سارا می‌نویسد | گِلی جواب می‌دهد |
+| When | Sara writes | Geli answers |
 |---|---|---|
-| یکشنبه | «نمونهٔ دوم سالم موند، ۱۰۲۰ درجه جواب داد» | «ثبت شد. تابلوی مجموعهٔ عید هم عوض شد: دمای پخت ۱۰۲۰ درجه است، نه ۱۰۵۰.» |
-| سه‌شنبه | «قیمت کاسه‌ها چی شد؟» | «۹۰۰ هزار، از ۲۰ نوامبر. کف قیمتت ۶۹۵ هزار است.» |
-| پنج‌شنبه | «کارهام چیه؟» | «یکی: پختن ۱۲ کاسهٔ اول، تا ۴ ژانویه.» |
-| یکشنبه، ۱۸:۰۰ | | «۱. نوشته‌ام هر پخت کوره حدود ۳۰۰ هزار تومان می‌شود. هنوز درسته؟» |
-| | «۱ آره» | «تأیید شد.» |
+| Sunday | The second sample held, 1020 degrees worked | Noted. The board of the Nowruz set changed too: it fires at 1020 degrees, not 1050. |
+| Tuesday | What happened to the price of the bowls? | 900 thousand toman, since 20 November. Your floor is 695 thousand. |
+| Thursday | What's on my list? | One thing: fire the first 12 bowls, by 4 January. |
+| Sunday, 18:00 | | 1. I wrote that each firing of the kiln costs about 300 thousand toman. Is that still true? |
+| | 1 yes | Confirmed. |
 
-پیام آخر مال کتابدار است: هفته‌ای یک بار، فقط چیزهایی که شاید دیگر درست نباشند.
+The last message is the librarian's: once a week, and only about things that may no longer be true.
 
-## امتحانش کن
+## Try it
 
-پلاگین را نصب کن، همین پوشه را بگیر و بپرس:
-
-<div dir="ltr">
+Install the plugin, take this folder and ask it something:
 
 ```bash
+git clone https://github.com/sysp0/ganjnameh-example
+cd ganjnameh-example
 python3 scripts/brain.py find قیمت کاسه
 python3 scripts/brain.py task list
 ```
 
-</div>
+Or open the folder in Claude Code and say "Should I give a discount for Nowruz?"
 
-یا در Claude Code بگو «تخفیف عید بدم؟».
+One script makes this whole folder with the real commands: [make_example.py](https://github.com/sysp0/ganjnameh/blob/main/scripts/make_example.py).
 
-همهٔ این پوشه با یک فایل و دستورهای واقعی ساخته می‌شود: [make_example.py](https://github.com/sysp0/ganjnameh/blob/main/scripts/make_example.py).
+## License
 
-</div>
-
-## In English
-
-The second brain of a made-up potter: two months of notes, prices that changed, tasks, a helper she asked for and a skill of her own. Everybody and every number in it is invented. It was built with the real commands of [Ganjnameh](https://github.com/sysp0/ganjnameh) and is here only for ideas. MIT license.
+[MIT](LICENSE)
